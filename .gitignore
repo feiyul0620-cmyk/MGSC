@@ -1,0 +1,37 @@
+# Local datasets, predictions and model artifacts
+data/
+demo_data/
+runs/
+smoke/
+results/
+logs/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.parquet
+*.csv
+*.jsonl
+settings.json
+best_validation.json
+test.json
+*.log
+*.xlsx
+*.zip
+*.tar.gz
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
