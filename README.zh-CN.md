@@ -1,4 +1,8 @@
-# MGSC
+<p align="center">
+  <img src="assets/MGSC.png" width="144" height="144" alt="MGSC 图标">
+</p>
+
+<h1 align="center">MGSC</h1>
 
 [English](README.md) · [模型结构](docs/model.md) · [数据格式](docs/data.md) · [默认配置](config.json)
 
@@ -11,7 +15,7 @@ MGSC 使用过去 30 天的观测，预测次日每个 1.5 km 网格中各类案
 参考环境为 Python 3.8.10、NumPy 1.20.3、PyTorch 2.4.1。在终端执行以下命令即可校验完整模型及全部消融。
 
 ```sh
-git clone https://github.com/feiyul0620-cmyk/-.git MGSC
+git clone https://github.com/feiyul0620-cmyk/MGSC.git
 cd MGSC
 python3 -m pip install -r requirements.txt
 python3 verify.py --ablations

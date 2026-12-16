@@ -1,4 +1,8 @@
-# MGSC
+<p align="center">
+  <img src="assets/MGSC.png" width="144" height="144" alt="MGSC logo">
+</p>
+
+<h1 align="center">MGSC</h1>
 
 [简体中文](README.zh-CN.md) · [Model](docs/model.md) · [Input format](docs/data.md) · [Configuration](config.json)
 
@@ -11,7 +15,7 @@ This repository includes the PyTorch implementation, ablations, training and eva
 Run these commands from a terminal with Python 3.8 or later. The reference environment used Python 3.8.10, NumPy 1.20.3 and PyTorch 2.4.1.
 
 ```sh
-git clone https://github.com/feiyul0620-cmyk/-.git MGSC
+git clone https://github.com/feiyul0620-cmyk/MGSC.git
 cd MGSC
 python3 -m pip install -r requirements.txt
 python3 verify.py --ablations
